@@ -284,33 +284,30 @@ ul {
 }
 
 .prod_details_addtocart_btn {
-      border-style: 2px solid !important;
+    border: none !important;
     cursor: pointer !important;
     line-height: inherit;
-    padding: 0px 16px;
+    padding: 12px 24px;
     position: relative;
     text-decoration: none;
-    text-transform: none;
-   
+    text-transform: uppercase;
     white-space: nowrap;
     width: 55%;
     border-radius: 8px;
     font-size: 16px;
-    font-weight: inherit;
+    font-weight: 700;
     min-height: 48px;
-       background: rgb(22, 22, 22) !important;
-    border-color: rgb(19, 19, 19) !important;
+    background: linear-gradient(to right, #0F4C81, #1A6BAD) !important;
     color: rgb(255, 255, 255) !important;
-
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
+    transition: all 0.3s ease !important;
 }
 
-
 .prod_details_addtocart_btn:hover{
-     background: rgba(222, 9, 9, 0.744) !important;; 
-  transform: scale(1.05) !important;
- border: none !important;
-     transition: transform 0.3s ease 0s !important;
-     
+    background: linear-gradient(to right, #F59E0B, #F7B643) !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15) !important;
+    border: none !important;
 }
 button {
     cursor: pointer;

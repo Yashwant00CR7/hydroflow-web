@@ -124,6 +124,21 @@ const ProductCard = ({ product }) => {
             >
               {truncated}
             </Typography>
+            
+            {/* Technical Specifications */}
+            {product.specs && (
+              <Box mb={1}>
+                <Typography variant="body2" style={{ fontSize: "0.75rem", color: "#2c5aa0", fontWeight: "600" }}>
+                  {product.brand} | {product.specs.pressureRating}
+                </Typography>
+                {product.specs.material && (
+                  <Typography variant="body2" style={{ fontSize: "0.7rem", color: "#666" }}>
+                    Material: {product.specs.material}
+                  </Typography>
+                )}
+              </Box>
+            )}
+            
             <Box display="flex" alignItems="center">
               <Typography variant="body1" className={classes.oldPrice}>
                 {oldPrice}

@@ -6,21 +6,29 @@ const TermsAndConditions = () => {
     <div className="privacy-policy-container">
       <MetaData title="Terms And Conditions" />
       <div className="container___">
-        <h1>Terms and Conditions of Sale</h1>
+        <h1>Terms and Conditions of Sale - Industrial Equipment</h1>
         <p>
-          Thank you for shopping with us! We really appreciate your business and
-          your interest in our products. We want to make sure you have a good
-          experience purchasing from our webstore, CricketWeapon.com.
+          Thank you for choosing our Hydraulics & Pneumatics Equipment Store! We greatly appreciate your business and
+          your trust in our industrial hydraulic and pneumatic solutions. We are committed to ensuring you have an
+          exceptional experience purchasing professional-grade equipment from our industrial equipment platform.
         </p>
         <p>
-          As with any shopping experience, there are certain terms and
-          conditions that apply. By placing an order and purchasing a product
-          from our website, you agree to the terms below along with other terms
-          on our website, such as return and warranty policies, our privacy
-          policy, and terms of use. Please make sure to review everything fully
-          and carefully so you are informed about your rights and obligations.
+          As with any industrial equipment purchase, there are specific terms and conditions that apply to hydraulic
+          and pneumatic equipment sales. By placing an order and purchasing equipment from our website, you agree to
+          the terms below along with other industrial equipment policies, such as return and warranty policies for
+          hydraulic systems, our privacy policy, and industrial equipment terms of use. Please review everything
+          thoroughly so you are fully informed about your rights and obligations when purchasing industrial equipment.
         </p>
         <h2>Acceptance of These Terms</h2>
+        <p>
+          You ("Customer") may place orders for hydraulic and pneumatic equipment with Hydraulics & Pneumatics
+          Equipment Store ("we," "our") via our website or through our technical sales representatives. By placing
+          an order, you consent to these Terms and Conditions of Sale ("Terms") and acknowledge that we will furnish
+          the industrial equipment subject to these Terms. Unless expressly agreed to or set forth in writing by
+          our authorized representatives, any term or condition in any order or other form or correspondence that
+          is in any way inconsistent with these Terms shall be inapplicable and of no force and effect whatsoever.
+        </p>
+        <h2>Orders</h2>
         <p>
           You (“Customer”) may place orders for Products with CricketWeapon
           ("we," "our") via our website. By placing an order, you consent to
@@ -171,11 +179,15 @@ const TermsAndConditions = () => {
           If you have any questions about these Terms and Conditions, please
           contact us at:
         </p>
-        <p style={{ fontWeight: "500" }}>CricketWeapon</p>
-        <p style={{ fontWeight: "500" }}>123 Main Street, City, Country</p>
+        <p style={{ fontWeight: "500" }}>Hydraulics & Pneumatics Equipment Store</p>
+        <p style={{ fontWeight: "500" }}>456 Industrial Boulevard, Manufacturing District, USA</p>
         <p style={{ fontWeight: "500" }}>
           Email:{" "}
-          <span style={{ fontWeight: "400" }}>info@cricketweapon.com</span>
+          <span style={{ fontWeight: "400" }}>support@hydraulicspneumatics.com</span>
+        </p>
+        <p style={{ fontWeight: "500" }}>
+          Technical Support:{" "}
+          <span style={{ fontWeight: "400" }}>1-800-HYDRAULIC (1-800-493-7285)</span>
         </p>
       </div>
     </div>

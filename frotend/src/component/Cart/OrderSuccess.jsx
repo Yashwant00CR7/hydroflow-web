@@ -32,15 +32,19 @@ const useStyles = makeStyles((theme) => ({
   viewOrdersButton: {
     marginTop: theme.spacing(4),
     padding: theme.spacing(2, 4),
-    backgroundColor: theme.palette.common.black,
+    background: "linear-gradient(to right, #0F4C81, #1A6BAD)",
     color: theme.palette.common.white,
-    borderRadius: theme.spacing(4),
+    borderRadius: "4px",
     textTransform: "uppercase",
     letterSpacing: 2,
     fontWeight: "bold",
-    transition: "background-color 0.3s ease",
+    boxShadow: "0 4px 8px rgba(0,0,0,0.2)",
+    border: "none",
+    transition: "all 0.3s ease",
     "&:hover": {
-      backgroundColor: "#ed1c24",
+      background: "linear-gradient(to right, #F59E0B, #F7B643)",
+      transform: "translateY(-2px)",
+      boxShadow: "0 6px 12px rgba(0,0,0,0.15)",
     },
   },
 }));

@@ -22,7 +22,8 @@ const useStyles = makeStyles((theme) => ({
     left: "10%",
     transform: "translateY(-50%)",
     textAlign: "left",
-    color: "#fff",
+    color: "#ffffff",
+    textShadow: "2px 2px 4px rgba(0, 0, 0, 0.8)",
     zIndex: 1,
     [theme.breakpoints.down("sm")]: {
       left: "50%",
@@ -59,15 +60,20 @@ const useStyles = makeStyles((theme) => ({
     },
   },
   productButton: {
-    backgroundColor: "transparent",
-    color: "#fff",
-    border: `1px solid ${theme.palette.common.white}`,
+    background: "linear-gradient(to right, #0F4C81, #1A6BAD)",
+    color: "#ffffff",
+    border: "none",
     borderRadius: theme.shape.borderRadius,
-    padding: theme.spacing(1, 3),
-    transition: "background-color 0.3s ease-in-out",
+    padding: theme.spacing(1.5, 4),
+    transition: "all 0.3s ease",
+    fontWeight: "700",
+    textTransform: "uppercase",
+    boxShadow: "0 2px 4px rgba(0, 0, 0, 0.2)",
     "&:hover": {
-      backgroundColor: theme.palette.common.white,
-      color: "#000",
+      background: "linear-gradient(to right, #F59E0B, #F7B643)",
+      color: "#ffffff",
+      transform: "translateY(-2px)",
+      boxShadow: "0 4px 8px rgba(0, 0, 0, 0.15)",
     },
     [theme.breakpoints.down("sm")]: {
       fontSize: "16px",
@@ -87,33 +93,33 @@ const useStyles = makeStyles((theme) => ({
 
 const slides = [
   {
-    image: require("../../Image/Cricket-wepon/img2.png"),
+    image: require("../../Image/Cricket-wepon/img1.png"),
     quote:
-      "Unleash Your Passion for Cricket and Embrace the Thrill of the Game",
+      "Power Your Industrial Operations with Premium Hydraulic Solutions",
     saleText:
-      "Get in the game with up to 50% off on a wide range of cricket gear's",
+      "Discover high-performance hydraulic components for maximum efficiency",
     productText: "Shop Now",
   },
   {
-    image: require("../../Image/Cricket-wepon/03.jpg"),
+    image: require("../../Image/Cricket-wepon/img2.png"),
     quote:
-      "Experience the Unparalleled Excitement and Achieve Victory with Our Premium Cricket Equipment",
+      "Experience Precision and Reliability with Our Advanced Pneumatic Systems",
     saleText:
-      "Limited Time Offer: Don't miss out on the opportunity to upgrade your game",
+      "Limited Time Offer: Up to 30% off on pneumatic cylinders and valves",
     productText: "Buy Now",
   },
   {
-    image: require("../../Image/Cricket-wepon/01.jpg"),
+    image: require("../../Image/Cricket-wepon/img3.png"),
     quote:
-      "Gear up with the Latest Innovations and Dominate the Field like Never Before",
-    saleText: "Discover New Arrivals and stay ahead of the competition",
+      "Innovate Your Workflow with Cutting-Edge Industrial Automation",
+    saleText: "New Arrivals: Latest hydraulic pumps and pneumatic actuators",
     productText: "Explore",
   },
   {
-    image: require("../../Image/Cricket-wepon/04.jpg"),
+    image: require("../../Image/Cricket-wepon/img4.png"),
     quote:
-      "Elevate Your Performance and Unleash Your True Cricketing Potential with Our Cutting-Edge Gear",
-    saleText: "New Arrivals: Enhance your skills and excel on the field",
+      "Elevate Your Industrial Performance with Sabari Hydro Pneumatics",
+    saleText: "Professional-grade components for demanding applications",
     productText: "Upgrade Now",
   },
 ];

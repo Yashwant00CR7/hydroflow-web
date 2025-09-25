@@ -1,7 +1,7 @@
 import React from "react";
 import "./TermsAndCondtion.css";
 import MetaData from "../component/layouts/MataData/MataData";
-import TermsImage from "../Image/about/tc.jpg";
+import TermsImage from "../Image/Cricket-wepon/about.png";
 const TermsAndConditionsPage = () => {
   return (
     <div className="terms-container">
@@ -16,16 +16,15 @@ const TermsAndConditionsPage = () => {
       </div>
       <div className="terms-content">
         <p>
-          Thank you for shopping with CricketWeapon! We appreciate your business
-          and your interest in our cricket equipment. We want to make sure you
-          have a good experience purchasing from our website.
+          Thank you for choosing our Hydraulics & Pneumatics Equipment Store! We appreciate your business
+          and your trust in our industrial hydraulic and pneumatic solutions. We are committed to ensuring
+          you have an exceptional experience when purchasing professional-grade equipment from our platform.
         </p>
         <p>
-          By placing an order and purchasing a product from our website, you
-          agree to the following terms and conditions, along with our return and
-          warranty policies, privacy policy, and terms of use. Please review
-          everything fully and carefully so you are informed about your rights
-          and obligations.
+          By placing an order and purchasing hydraulic or pneumatic equipment from our website, you
+          agree to the following terms and conditions, along with our industrial equipment return and
+          warranty policies, privacy policy, and terms of use. Please review everything thoroughly
+          so you are fully informed about your rights and obligations when purchasing industrial equipment.
         </p>
         <h2>Acceptance of These Terms</h2>
         <p>
@@ -40,29 +39,30 @@ const TermsAndConditionsPage = () => {
         </p>
         <h2>Orders</h2>
         <p>
-          All orders are subject to CricketWeapon's acceptance. We may refuse to
-          accept, cancel, or limit any order or order quantity for any reason,
-          even after an order confirmation has been sent. If we cancel an order
-          after you have been charged, we will refund you the charged amount.
+          All orders for hydraulic and pneumatic equipment are subject to our acceptance and technical
+          verification. We may refuse to accept, cancel, or limit any order or order quantity for any reason,
+          including technical compatibility, safety requirements, or availability constraints, even after an
+          order confirmation has been sent. If we cancel an order after you have been charged, we will
+          refund you the charged amount within 5-7 business days.
         </p>
-        <h2>Product Offering</h2>
+        <h2>Industrial Equipment Offering</h2>
         <p>
-          All product descriptions on our website are subject to change without
-          notice at our sole discretion. We reserve the right to change or
-          discontinue a product at any time. While we make every effort to
-          display the colors and images of the products accurately, we cannot
-          guarantee that your device's display will be an exact reflection of
-          the physical item.
+          All hydraulic and pneumatic equipment descriptions, technical specifications, and performance
+          data on our website are subject to change without notice at our sole discretion. We reserve
+          the right to change, discontinue, or upgrade any industrial equipment at any time based on
+          manufacturer updates or safety requirements. While we make every effort to display accurate
+          technical specifications, images, and performance data, we cannot guarantee that your device's
+          display will be an exact reflection of the physical equipment or its actual performance characteristics.
         </p>
-        <h2>Price</h2>
+        <h2>Pricing</h2>
         <p>
-          All prices are subject to change until your order is accepted by
-          CricketWeapon. Prices displayed on the website exclude shipping
-          charges, which are calculated and displayed based on the selected
-          shipping option during checkout. The prices on the website may differ
-          from those in physical stores that stock CricketWeapon products. We
-          reserve the right to correct pricing errors and notify you of any
-          changes before proceeding with your order.
+          All prices for hydraulic and pneumatic equipment are subject to change until your order is
+          accepted by our sales team. Prices displayed on the website exclude shipping charges, handling
+          fees for industrial equipment, and any required technical installation services, which are
+          calculated and displayed based on the selected shipping option and equipment specifications
+          during checkout. Industrial equipment prices may vary based on quantity, customization requirements,
+          and current market conditions. We reserve the right to correct pricing errors and notify you
+          of any changes before proceeding with your order.
         </p>
         <h2>Special Offers</h2>
         <p>

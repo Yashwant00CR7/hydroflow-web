@@ -137,12 +137,33 @@ function Header() {
             </div>
           </div>
           {!searchBarActive && (
-            <Link to="/">
-              <img
-                src={require("../../../Image/logo.png")}
-                alt="logo"
-                className="headerBottom__logo_main"
-              />
+            <Link to="/" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none' }}>
+              {/* SVG Logo with Gear Icon */}
+              <svg width="40" height="40" viewBox="0 0 40 40" style={{ marginRight: '10px' }}>
+                <circle cx="20" cy="20" r="18" fill="#0F4C81" stroke="#F59E0B" strokeWidth="2"/>
+                <path d="M20 8l2 4h4l-2 6 4 2-4 2 2 6h-4l-2 4-2-4h-4l2-6-4-2 4-2-2-6h4l2-4z" fill="#F4F6F8"/>
+                <circle cx="20" cy="20" r="4" fill="#F4F6F8"/>
+              </svg>
+              <div style={{ display: 'flex', flexDirection: 'column' }}>
+                <span style={{ 
+                  fontSize: '1.4rem', 
+                  fontWeight: 'bold', 
+                  color: '#0F4C81',
+                  fontFamily: 'Archivo, sans-serif',
+                  lineHeight: '1.2'
+                }}>
+                  Sabari Hydro
+                </span>
+                <span style={{ 
+                  fontSize: '1.1rem', 
+                  fontWeight: '600', 
+                  color: '#F59E0B',
+                  fontFamily: 'Archivo, sans-serif',
+                  lineHeight: '1'
+                }}>
+                  Pneumatics
+                </span>
+              </div>
             </Link>
           )}
 

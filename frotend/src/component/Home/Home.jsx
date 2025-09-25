@@ -30,7 +30,7 @@ function Home() {
       ) : (
         <>
           <>
-            <MataData title="Cricket Weapon" />
+            <MataData title="Sabari Hydro Pneumatics - Industrial Components" />
             <div className="Home_Page">
               <div className="heroSlider_Home">
                 <HeroSlider />;
@@ -42,9 +42,10 @@ function Home() {
                     textAlign: "center",
                     fontFamily: `"Archivo", sans-serif`,
                     fontWeight: "800",
+                    color: "#0F4C81"
                   }}
                 >
-                  Featured Products
+                  Featured Industrial Components
                 </h2>
                 {products &&
              
@@ -55,7 +56,7 @@ function Home() {
               
               </div>
 
-              <h2 className="trending_heading">Trending Products</h2>
+              <h2 className="trending_heading">Hydraulics & Pneumatics Solutions</h2>
 
               <div className="trending-products">
                 {products &&

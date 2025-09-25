@@ -34,12 +34,20 @@ const useStyles = makeStyles((theme) => ({
   submitButton: {
     marginTop: theme.spacing(2),
     width: "50%",
-    backgroundColor: "#000000",
+    background: "linear-gradient(to right, #0F4C81, #1A6BAD)",
     color: "#FFFFFF",
     height: "3rem",
+    fontWeight: "700",
+    textTransform: "uppercase",
+    borderRadius: "4px",
+    boxShadow: "0 4px 8px rgba(0,0,0,0.2)",
+    border: "none",
+    transition: "all 0.3s ease",
     "&:hover": {
-      backgroundColor: "#ed1c24",
+      background: "linear-gradient(to right, #F59E0B, #F7B643)",
       color: "#FFFFFF",
+      transform: "translateY(-2px)",
+      boxShadow: "0 6px 12px rgba(0,0,0,0.15)",
     },
   },
   outlinedInput: {

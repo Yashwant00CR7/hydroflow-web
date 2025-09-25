@@ -1,4 +1,4 @@
-# Cricket Weapon E-Commerce Shopping App
+# 🔧 Hydraulics & Pneumatics Equipment Store
 ---
 ### ⚙️ &nbsp; Time Taken to Complete this Project :
 <p align="center">
@@ -14,7 +14,7 @@
 
 ## Introduction
 ---
-Welcome to Cricket Weapon, an e-commerce shopping app built using the MERN (MongoDB, Express, React, Node.js) stack and Material-UI (MUI) for the user interface. This project provides both normal user and admin modes, offering a wide range of features to enhance the shopping experience.
+Welcome to the **Hydraulics & Pneumatics Equipment Store**, a modern e-commerce application built using the MERN (MongoDB, Express, React, Node.js) stack with Material-UI (MUI) for a professional industrial design. This project features a comprehensive hydraulics and pneumatics equipment catalog with both customer and admin functionality, designed specifically for the industrial equipment market.
 
 ## Demo
 
@@ -36,6 +36,33 @@ https://github.com/MehraDevesh2022/CricketWeapon-Store/assets/96515074/bfc07258-
 
 
 ![MongoDB](https://img.shields.io/badge/-MongoDB-green) ![Express](https://img.shields.io/badge/-Express-blue) ![React](https://img.shields.io/badge/-React-blue) ![Node.js](https://img.shields.io/badge/-Node.js-green) ![Material-UI](https://img.shields.io/badge/-Material--UI-blue) ![Stripe](https://img.shields.io/badge/-Stripe-blue) ![Mongoose](https://img.shields.io/badge/-Mongoose-green) ![Redux](https://img.shields.io/badge/-Redux-purple) ![Redux-thunk](https://img.shields.io/badge/-Redux--thunk-purple) ![CSS3](https://img.shields.io/badge/-CSS3-blue)
+
+## 🎨 Professional Industrial Theme
+
+This application features a modern **Hydraulics & Pneumatics** industrial design system:
+
+- **Primary Color**: `#0F4C81` (Professional Deep Blue)
+- **Accent Color**: `#F59E0B` (Hydraulic Orange)
+- **Design Elements**: 
+  - Industrial gradient backgrounds
+  - Professional button styling with hover effects
+  - Hydraulic cylinder loading animations
+  - Modern shadows and transitions
+  - Responsive design optimized for industrial equipment browsing
+
+## 🚀 Quick Start Commands
+
+### Frontend Development Server
+```bash
+cd frotend
+npx react-scripts start
+```
+
+### Backend Development Server
+```bash
+cd backend
+npm run dev
+```
 
 ## Project Configuration Guide
 
@@ -75,13 +102,13 @@ https://github.com/MehraDevesh2022/CricketWeapon-Store/assets/96515074/bfc07258-
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/MehraDevesh2022/CricketWeapon-Store.git
-    cd CricketWeapon-Store
+    git clone https://github.com/MehraDevesh2022/mern-ecommerce-CricketWeapon-Store.git
+    cd mern-ecommerce-CricketWeapon-Store
     ```
 2.  Install dependencies:
     ```bash
     npm install
-    cd frorntend
+    cd frotend
     npm install
     cd ..
     ```
@@ -111,14 +138,50 @@ https://github.com/MehraDevesh2022/CricketWeapon-Store/assets/96515074/bfc07258-
 
     ````
 
-4.  Run the app:
-
+4.  Start the backend server:
     ```bash
-    cd backend &&
+    cd backend
     npm start
     ```
 
-    ## Features
+5.  Start the frontend application:
+    ```bash
+    cd frotend
+    npx react-scripts start
+    ```
+
+    The frontend will start on `http://localhost:3000` and the backend on `http://localhost:5000`
+
+## 📋 Available Scripts
+
+### Frontend Commands (run from `/frotend` directory)
+```bash
+# Start development server
+npx react-scripts start
+
+# Build for production
+npx react-scripts build
+
+# Run tests
+npx react-scripts test
+
+# Eject from Create React App (irreversible)
+npx react-scripts eject
+```
+
+### Backend Commands (run from `/backend` directory)
+```bash
+# Start production server
+npm start
+
+# Start development server with auto-reload
+npm run dev
+
+# Seed database with sample data
+npm run seed
+```
+
+## Features
 
 ### Normal User Mode
 

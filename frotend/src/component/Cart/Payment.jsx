@@ -660,7 +660,28 @@ const PaymentComponent = () => {
                 className={classes.placeOrderBtn}
                 fullWidth
                 // disabled={isDisable}
-                style={{ marginTop: "3rem" }}
+                style={{ 
+                  marginTop: "3rem",
+                  background: "linear-gradient(to right, #0F4C81, #1A6BAD)",
+                  color: "#fff",
+                  fontWeight: "700",
+                  textTransform: "uppercase",
+                  borderRadius: "4px",
+                  boxShadow: "0 4px 8px rgba(0,0,0,0.2)",
+                  border: "none",
+                  transition: "all 0.3s ease",
+                  height: "48px"
+                }}
+                onMouseEnter={(e) => {
+                  e.target.style.background = "linear-gradient(to right, #F59E0B, #F7B643)";
+                  e.target.style.transform = "translateY(-2px)";
+                  e.target.style.boxShadow = "0 6px 12px rgba(0,0,0,0.15)";
+                }}
+                onMouseLeave={(e) => {
+                  e.target.style.background = "linear-gradient(to right, #0F4C81, #1A6BAD)";
+                  e.target.style.transform = "translateY(0)";
+                  e.target.style.boxShadow = "0 4px 8px rgba(0,0,0,0.2)";
+                }}
                 onClick={paymentSubmitHandler}
               >
                 Place Order
@@ -741,6 +762,27 @@ const PaymentComponent = () => {
                     variant="contained"
                     color="primary"
                     className="coupon-box-apply-btn"
+                    style={{
+                      background: "linear-gradient(to right, #0F4C81, #1A6BAD)",
+                      color: "#fff",
+                      fontWeight: "700",
+                      textTransform: "uppercase",
+                      borderRadius: "4px",
+                      boxShadow: "0 4px 8px rgba(0,0,0,0.2)",
+                      border: "none",
+                      transition: "all 0.3s ease",
+                      height: "40px"
+                    }}
+                    onMouseEnter={(e) => {
+                      e.target.style.background = "linear-gradient(to right, #F59E0B, #F7B643)";
+                      e.target.style.transform = "translateY(-2px)";
+                      e.target.style.boxShadow = "0 6px 12px rgba(0,0,0,0.15)";
+                    }}
+                    onMouseLeave={(e) => {
+                      e.target.style.background = "linear-gradient(to right, #0F4C81, #1A6BAD)";
+                      e.target.style.transform = "translateY(0)";
+                      e.target.style.boxShadow = "0 4px 8px rgba(0,0,0,0.2)";
+                    }}
                     onClick={handleApplyCoupon}
                   >
                     Apply

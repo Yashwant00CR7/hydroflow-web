@@ -1,42 +1,62 @@
-.parent-container {
+/*
+  This is the main container for the loader.
+  Use it to center the loader on the page or within another element.
+*/
+.hydraulic-loader {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100%;
-  width: fit-content;
-  margin: 0 auto;
-  background-color: #f5f5f5;
-  
+  min-height: 70vh;
+  width: 100%;
+  padding: 3rem 0;
+  overflow: visible;
 }
 
-.cricket-ball-loader {
-  overflow: hidden;
-  width: fit-content;
-  margin: 10rem auto;
-}
-
-.spinner {
+/*
+  This class is applied to the SVG component itself.
+  We set its size here.
+*/
+.piston-anim {
   width: auto;
-  height: 7.5rem;
-  animation: spin 1s infinite linear;
-  transform-origin: center center;
+  height: 12rem;
+  max-height: 12rem;
+  color: #0F4C81; /* Updated to match hydraulics theme */
 }
 
-@keyframes spin {
+/*
+  This is the key part: we target the <g> element with the id="piston-rod"
+  inside our SVG and apply the 'pump' animation to it.
+*/
+.piston-anim #piston-rod {
+  animation: pump 1.5s infinite ease-in-out;
+}
+
+/*
+  The @keyframes rule defines the animation steps.
+  0% -> Start position
+  50% -> Piston is extended (moved up using translateY)
+  100% -> Back to start position
+*/
+@keyframes pump {
   0% {
-    transform: rotate(0deg);
+    transform: translateY(0%);
+  }
+  50% {
+    transform: translateY(-25%);
   }
   100% {
-    transform: rotate(360deg);
+    transform: translateY(0%);
   }
 }
 
+/* A simple media query for smaller screens */
 @media (max-width: 799px) {
-  .cricket-ball-loader {
-    margin: 12rem auto;
+  .hydraulic-loader {
+    padding: 2rem 0;
   }
-
-  .spinner {
-    height: 7rem;
+  
+  .piston-anim {
+    height: 10rem;
+    max-height: 10rem;
   }
 }

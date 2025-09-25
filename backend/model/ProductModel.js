@@ -2,12 +2,12 @@ const mongoose  = require("mongoose");
 const productSchema = mongoose.Schema({
   name: {
     type: String,
-    required: [true, "Please Enter prodcut name"],
+    required: [true, "Please Enter product name"],
     trim: true,
   },
   description: {
     type: String,
-    required: [true, "Please Enter prodcut description"],
+    required: [true, "Please Enter product description"],
   },
   price: {
     type: Number,
@@ -18,7 +18,48 @@ const productSchema = mongoose.Schema({
     type: String,
     required: [true, "Please Enter product info"],
   },
-
+  brand: {
+    type: String,
+    required: [true, "Please Enter product brand"],
+    trim: true,
+  },
+  sku: {
+    type: String,
+    required: [true, "Please Enter product SKU"],
+    unique: true,
+    trim: true,
+  },
+  isFeatured: {
+    type: Boolean,
+    default: false,
+  },
+  // Technical specifications for hydraulics and pneumatics
+  specs: {
+    pressureRating: {
+      type: String,
+      required: [true, "Please Enter pressure rating"],
+    },
+    diameter: {
+      type: String,
+    },
+    flowRate: {
+      type: String,
+    },
+    material: {
+      type: String,
+      required: [true, "Please Enter material"],
+    },
+    connectionType: {
+      type: String,
+      required: [true, "Please Enter connection type"],
+    },
+    temperatureRange: {
+      type: String,
+    },
+    strokeLength: {
+      type: String, // For cylinders
+    },
+  },
   ratings: {
     type: Number,
     default: 0,
@@ -37,7 +78,7 @@ const productSchema = mongoose.Schema({
   ],
   category: {
     type: String,
-    required: [true, "Please eneter Product Category"],
+    required: [true, "Please enter Product Category"],
   },
   Stock: {
     type: Number,

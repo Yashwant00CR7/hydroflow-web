@@ -1,16 +1,40 @@
 html,
-body,
-#root {
+:root {
+  --industrial-blue: #0F4C81;
+  --dark-gray: #2B2B2B;
+  --light-background: #F4F6F8;
+  --accent-amber: #F59E0B;
+  --white: #FFFFFF;
+}
+
+body{
+  background-color: var(--light-background);
+  margin: 0px;
+  padding: 0px;
+  font-family: 'Archivo', sans-serif;
+  color: var(--dark-gray);
+}#root {
   height: 100%;
   width: 100%;
 }
 
 body{
-  background-color: #f1f1f1;
+  background-color: #f5f7fa;
   margin: 0px;
   padding: 0px;
 
-  font-family: 'Archivo', sans-serif;;
+  font-family: 'Archivo', sans-serif;
+}
+
+/* Industrial Theme Colors */
+:root {
+  --primary-blue: #2c5aa0;
+  --secondary-blue: #1e3a5f;
+  --accent-orange: #ff6b35;
+  --light-gray: #f5f7fa;
+  --dark-gray: #4a4a4a;
+  --success-green: #28a745;
+  --warning-yellow: #ffc107;
 }
 /* Chrome, Safari, Edge, Opera */
 input::-webkit-outer-spin-button,
@@ -20,6 +44,51 @@ input::-webkit-inner-spin-button {
 }
 
 /* Firefox */
+
+/* Global Button Styles - Hydraulics & Pneumatics Theme */
+.btn-primary, 
+button.primary,
+.MuiButton-containedPrimary {
+  background: linear-gradient(to right, #0F4C81, #1A6BAD) !important;
+  color: #fff !important;
+  border: none !important;
+  padding: 10px 20px !important;
+  border-radius: 4px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+}
+
+.btn-primary:hover,
+button.primary:hover,
+.MuiButton-containedPrimary:hover {
+  background: linear-gradient(to right, #F59E0B, #F7B643) !important;
+  color: #fff !important;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15) !important;
+  transform: translateY(-2px) !important;
+}
+
+.btn-secondary,
+button.secondary {
+  background: linear-gradient(to right, #6c757d, #5a6268) !important;
+  color: #fff !important;
+  border: none !important;
+  padding: 10px 20px !important;
+  border-radius: 4px !important;
+  font-weight: 600 !important;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1) !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+}
+
+.btn-secondary:hover,
+button.secondary:hover {
+  background: linear-gradient(to right, #5a6268, #495057) !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15) !important;
+}
 
 /* input[type="number"] {
   

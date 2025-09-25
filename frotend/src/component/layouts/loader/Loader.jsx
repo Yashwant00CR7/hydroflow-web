@@ -1,11 +1,11 @@
 import React from "react";
-import { ReactComponent as CricketBall } from "../../../Image/Loader-svg/LoaderBlack.svg";
+import { ReactComponent as HydraulicCylinder } from "./HydraulicCylinder.svg"; // Make sure the SVG file is in the same folder
 import "./Loader.css";
 
-const CricketBallLoader = () => (
-  <div className="cricket-ball-loader">
-    <CricketBall className="spinner" />
+const HydraulicLoader = () => (
+  <div className="hydraulic-loader">
+    <HydraulicCylinder className="piston-anim" />
   </div>
 );
 
-export default CricketBallLoader;
+export default HydraulicLoader;

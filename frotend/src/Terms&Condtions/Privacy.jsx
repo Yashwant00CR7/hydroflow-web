@@ -8,35 +8,34 @@ const PrivacyPolicy = () => {
     <div className="privacy-policy-container">
      <MetaData title={"Privacy Policy"} />
       <div className="container___">
-        <h1>Privacy Policy of CricketWeapon</h1>
+        <h1>Privacy Policy of Hydraulics & Pneumatics Equipment Store</h1>
         <p style={{ fontSize: "16px", fontWeight: "600" }}>
           {" "}
-          Effective Date: 23-12-2021
+          Effective Date: September 25, 2025
         </p>
         <p>
-          At CricketWeapon, we value the privacy of our customers and are
-          committed to protecting your personal information. This Privacy Policy
-          explains how we collect, use, disclose, and safeguard your information
-          when you use our website and services. Please read this Privacy Policy
-          carefully. By accessing or using our website and services, you
-          acknowledge that you have read, understood, and agree to be bound by
-          all the terms outlined in this Privacy Policy.
+          At Hydraulics & Pneumatics Equipment Store, we value the privacy of our industrial customers and are
+          committed to protecting your personal and business information. This Privacy Policy explains how we
+          collect, use, disclose, and safeguard your information when you use our website and industrial equipment
+          services. Please read this Privacy Policy carefully. By accessing or using our website and services,
+          you acknowledge that you have read, understood, and agree to be bound by all the terms outlined in
+          this Privacy Policy.
         </p>
         <h2>1. Information We Collect</h2>
-        <h3>1.1 Personal Information:</h3>
+        <h3>1.1 Personal and Business Information:</h3>
         <p>
-          We may collect personal information that you voluntarily provide to us
-          when you register an account, place an order, subscribe to our
-          newsletter, participate in contests or surveys, or contact us for
-          support. This information may include your name, email address, phone
-          number, shipping address, billing address, and payment details.
+          We may collect personal and business information that you voluntarily provide to us when you register
+          a business account, place orders for hydraulic or pneumatic equipment, subscribe to our technical
+          newsletters, participate in industrial surveys, or contact our technical support team. This information
+          may include your name, business name, company registration details, email address, phone number,
+          shipping address, billing address, payment details, and technical specifications for custom equipment.
         </p>
-        <h3>1.2 Non-Personal Information:</h3>
+        <h3>1.2 Technical and Usage Information:</h3>
         <p>
-          When you interact with our website, we may collect non-personal
-          information about your device, browsing actions, and usage patterns.
-          This information may include your IP address, browser type, operating
-          system, referring URLs, and interactions with our website.
+          When you interact with our industrial equipment website, we may collect technical information about
+          your device, browsing actions, and usage patterns related to hydraulic and pneumatic equipment
+          searches. This information may include your IP address, browser type, operating system, referring
+          URLs, equipment specifications viewed, and interactions with our technical documentation and catalogs.
         </p>
         <h2>2. Use of Information</h2>
         <h3>2.1 Personal Information:</h3>
@@ -117,9 +116,8 @@ const PrivacyPolicy = () => {
           </Link>
         </p>
         <p>
-          By using the CricketWeapon website and services, you agree to the
-          collection, use, and disclosure of your information as described in
-          this Privacy Policy.
+          By using the Hydraulics & Pneumatics Equipment Store website and services, you agree to the
+          collection, use, and disclosure of your information as described in this Privacy Policy.
         </p>
       </div>
     </div>

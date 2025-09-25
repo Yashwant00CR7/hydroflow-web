@@ -197,14 +197,49 @@ useEffect(() => {
 
                     <div className="productDescription">
                       <div className="productDiscriptiopn_text">
-                        <h4>Descripition :</h4>
+                        <h4>Description :</h4>
                         <p>{product.description}</p>
                       </div>
+                      
+                      {/* Technical Specifications */}
+                      {product.specs && (
+                        <div className="technical_specifications">
+                          <h4>Technical Specifications:</h4>
+                          <div className="specs_grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '10px', marginTop: '10px' }}>
+                            {product.brand && (
+                              <div><strong>Brand:</strong> {product.brand}</div>
+                            )}
+                            {product.specs.pressureRating && (
+                              <div><strong>Pressure Rating:</strong> {product.specs.pressureRating}</div>
+                            )}
+                            {product.specs.material && (
+                              <div><strong>Material:</strong> {product.specs.material}</div>
+                            )}
+                            {product.specs.connectionType && (
+                              <div><strong>Connection Type:</strong> {product.specs.connectionType}</div>
+                            )}
+                            {product.specs.diameter && (
+                              <div><strong>Diameter:</strong> {product.specs.diameter}</div>
+                            )}
+                            {product.specs.flowRate && (
+                              <div><strong>Flow Rate:</strong> {product.specs.flowRate}</div>
+                            )}
+                            {product.specs.temperatureRange && (
+                              <div><strong>Temperature Range:</strong> {product.specs.temperatureRange}</div>
+                            )}
+                            {product.specs.strokeLength && (
+                              <div><strong>Stroke Length:</strong> {product.specs.strokeLength}</div>
+                            )}
+                          </div>
+                        </div>
+                      )}
+                      
                       <div className="prod_details_offers">
-                        <h4>Offers and Discounts</h4>
+                        <h4>Industrial Solutions & Support</h4>
                         <ul>
-                          <li>No Cost EMI on Credit Card</li>
-                          <li>Pay Later & Avail Cashback</li>
+                          <li>Technical Support & Installation Guidance</li>
+                          <li>Bulk Orders & Custom Solutions Available</li>
+                          <li>Fast Delivery for Industrial Components</li>
                         </ul>
                       </div>
                       <div className="deliveryText">

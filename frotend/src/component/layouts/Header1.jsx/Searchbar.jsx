@@ -62,7 +62,7 @@ const Search = ({
           <form onSubmit={handleSearchFormSubmit} className="search_from">
             <SearchInput
               type="text"
-              placeholder="Search........."
+              placeholder="Search hydraulics, pneumatics, pumps, hoses..."
               value={searchValue}
               onChange={handleSearchInputChange}
             />

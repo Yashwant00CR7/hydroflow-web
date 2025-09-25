@@ -10,10 +10,14 @@ import {
 
 const useStyles = makeStyles((theme) => ({
   Services_section: {
-    backgroundColor: "#000",
-    paddingTop: theme.spacing(0.5),
-    paddingBottom: theme.spacing(0.5),
+    backgroundColor: "#0F4C81",
+    backgroundImage: "linear-gradient(to right, #0a3c69, #0F4C81, #0a3c69)",
+    paddingTop: theme.spacing(1),
+    paddingBottom: theme.spacing(1),
     fontFamily: "'Roboto', sans-serif",
+    boxShadow: "0 4px 8px rgba(0,0,0,0.2)",
+    position: "relative",
+    zIndex: 1,
   },
   Services_wrapper: {
     display: "flex",
@@ -22,35 +26,45 @@ const useStyles = makeStyles((theme) => ({
     flexWrap: "wrap",
     height: "auto",
     paddingTop: "20px",
+    paddingBottom: "10px",
     justifyContent: "center",
   },
   Services_card: {
     display: "flex",
     alignItems: "center",
-    backgroundColor: "#111",
+    backgroundColor: "rgba(255, 255, 255, 0.07)",
     borderRadius: theme.spacing(1),
     padding: theme.spacing(2),
     marginLeft: "1rem",
     marginBottom: theme.spacing(2),
+    boxShadow: "0 2px 6px rgba(0,0,0,0.1)",
+    transition: "all 0.3s ease",
+    border: "1px solid rgba(255, 255, 255, 0.1)",
+    "&:hover": {
+      transform: "translateY(-3px)",
+      boxShadow: "0 4px 12px rgba(0,0,0,0.15)",
+      backgroundColor: "rgba(255, 255, 255, 0.12)",
+    }
   },
   Services_icon: {
-    color: "#ed1c24",
+    color: "#F59E0B",
     fontSize: "3rem",
     marginRight: theme.spacing(2.5),
     "& svg": {
       fontSize: "3rem !important",
+      filter: "drop-shadow(0 2px 3px rgba(0,0,0,0.2))",
     },
-
   },
   Services_cardTitle: {
     color: "#fff",
     fontWeight: "bold",
-    fontSize: "1rem",
+    fontSize: "1.1rem",
+    textShadow: "0 1px 2px rgba(0,0,0,0.2)",
   },
   Services_cardInfo: {
-    color: "rgba(255, 255, 255, 0.7)",
+    color: "rgba(255, 255, 255, 0.85)",
     fontWeight: 300,
-    fontSize: "0.8rem",
+    fontSize: "0.9rem",
   },
 }));
 

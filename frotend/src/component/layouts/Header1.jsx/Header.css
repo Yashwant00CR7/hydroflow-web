@@ -81,27 +81,35 @@
   border: none;
   text-align: center;
   color: rgb(255, 255, 255);
-  background-color: rgb(75, 66, 66);
-  font-weight: 400;
+  background: linear-gradient(to right, #0F4C81, #1A6BAD);
+  font-weight: 500;
   font-size: 12px;
   cursor: pointer;
+  border-radius: 4px;
+  padding: 6px 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 .headerLogin > button:hover {
-  color: #ed1c24;
-  transition: all 0.25s ease;
+  background: linear-gradient(to right, #F59E0B, #F7B643);
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
 }
 .headerBottom {
   height: 100%;
   /* border: 2px solid; */
   display: flex;
-  justify-content: space-around;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
 }
 .headerBottom__logo{
-  width:  auto;
-height: 52px;
-padding: auto;
-
-align-self: center;
+  width: auto;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
 }
 
 
@@ -115,9 +123,12 @@ align-self: center;
   display: none;
 }
 .headerBottom_navMenu{
-width: auto;
-height: 64px;
-
+  width: auto;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  flex: 1;
+  justify-content: center;
 }
 .headerBottom_navMenu ul{
   display: flex;
@@ -161,8 +172,8 @@ list-style: none;
   gap: 1.1rem;
   align-items: center;
   font-size: 14px;
-   width: auto;
-
+  width: auto;
+  flex: 0 0 auto;
 }
 
 .headerBotttom_icons>*:hover{
